@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 - 🎓 **B.Tech in CSE** at **Malla Reddy University** *(Class of 2027)*
-- ☕ Primary Language: **Java** — focused on **Building Web Applications** with **REST APIs** and **MySQL**
+- ☕ Primary Language: **Java** — focused on **Building Web Applications** with **Spring Boot**, **REST APIs**, and **MySQL**
 - 🎨 Frontend Stack: **HTML5, CSS3, Bootstrap, and React.js**
 - 🧩 Practicing **Problem Solving & DSA** in Java
 - 📫 Reach me at **saipatel1714@gmail.com**
@@ -52,12 +52,3 @@
 
 ### 🧩 Problem Solving
 - Writing clean, structured solutions in **Java** covering **OOP, Collections, Arrays, Strings, Recursion, and Core DSA**
-
----
-
-### 📊 GitHub Overview
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=VenkataSai-9392&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VenkataSai-9392&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
-</div>
